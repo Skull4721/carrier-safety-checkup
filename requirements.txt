@@ -1,0 +1,3 @@
+# Runtime dependencies (also used by Streamlit Community Cloud)
+httpx>=0.27,<1
+streamlit>=1.40,<2

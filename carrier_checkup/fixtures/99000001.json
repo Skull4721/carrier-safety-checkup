@@ -1,0 +1,99 @@
+{
+  "_scenario": "Established fleet with a clean record (expect an A)",
+  "carrier": {
+    "content": {
+      "_links": {
+        "self": {
+          "href": "https://mobile.fmcsa.dot.gov/qc/services/carriers/99000001"
+        }
+      },
+      "carrier": {
+        "allowedToOperate": "Y",
+        "bipdInsuranceOnFile": "1000",
+        "bipdInsuranceRequired": "Y",
+        "bipdRequiredAmount": "750",
+        "bondInsuranceOnFile": "0",
+        "brokerAuthorityStatus": "N",
+        "cargoInsuranceOnFile": "0",
+        "carrierOperation": {
+          "carrierOperationCode": "A",
+          "carrierOperationDesc": "Interstate"
+        },
+        "censusTypeId": {
+          "censusType": "C",
+          "censusTypeDesc": "CARRIER",
+          "censusTypeId": 1
+        },
+        "commonAuthorityStatus": "A",
+        "contractAuthorityStatus": "N",
+        "crashTotal": 3,
+        "dotNumber": 99000001,
+        "driverInsp": 160,
+        "driverOosInsp": 5,
+        "driverOosRate": 3.1,
+        "fatalCrash": 0,
+        "hazmatInsp": 0,
+        "hazmatOosInsp": 0,
+        "hazmatOosRate": 0.0,
+        "injCrash": 1,
+        "isPassengerCarrier": "N",
+        "legalName": "PRAIRIE LINE FREIGHT LLC (DEMO)",
+        "mcs150Outdated": "N",
+        "phyCity": "RAPID CITY",
+        "phyCountry": "US",
+        "phyState": "SD",
+        "phyStreet": "100 EXAMPLE RD",
+        "phyZip": "00000",
+        "safetyRating": "S",
+        "safetyRatingDate": "{{days_ago:2100|%Y-%m-%d}}",
+        "statusCode": "A",
+        "totalDrivers": 48,
+        "totalPowerUnits": 42,
+        "towawayCrash": 2,
+        "vehicleInsp": 120,
+        "vehicleOosInsp": 18,
+        "vehicleOosRate": 15.0,
+        "vehicleOosRateNationalAverage": "23.2",
+        "driverOosRateNationalAverage": "6.4",
+        "hazmatOosRateNationalAverage": "4.4"
+      }
+    },
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "authority": {
+    "content": [
+      {
+        "carrierAuthority": {
+          "applicantID": 9900001,
+          "authority": "Y",
+          "authorizedForBroker": "N",
+          "authorizedForHHG": "N",
+          "authorizedForPassenger": "N",
+          "authorizedForProperty": "Y",
+          "brokerAuthorityStatus": "N",
+          "commonAuthorityStatus": "A",
+          "contractAuthorityStatus": "N",
+          "docketNumber": 9900001,
+          "dotNumber": 99000001,
+          "prefix": "MC"
+        }
+      }
+    ],
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "census": [
+    {
+      "dot_number": "99000001",
+      "legal_name": "PRAIRIE LINE FREIGHT LLC (DEMO)",
+      "add_date": "{{days_ago:4400|%Y%m%d}}",
+      "mcs150_date": "{{days_ago:300|%Y%m%d}}",
+      "status_code": "A",
+      "carrier_operation": "A",
+      "classdef": "AUTHORIZED FOR HIRE",
+      "power_units": "42",
+      "total_drivers": "48",
+      "docket1prefix": "MC",
+      "docket1": "9900001"
+    }
+  ]
+}

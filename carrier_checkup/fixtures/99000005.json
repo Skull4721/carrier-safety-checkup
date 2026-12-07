@@ -1,0 +1,98 @@
+{
+  "_scenario": "Authority revoked, out-of-service order, no insurance (F)",
+  "carrier": {
+    "content": {
+      "_links": {
+        "self": {
+          "href": "https://mobile.fmcsa.dot.gov/qc/services/carriers/99000005"
+        }
+      },
+      "carrier": {
+        "allowedToOperate": "N",
+        "bipdInsuranceOnFile": "0",
+        "bipdInsuranceRequired": "Y",
+        "bipdRequiredAmount": "750",
+        "bondInsuranceOnFile": "0",
+        "brokerAuthorityStatus": "N",
+        "cargoInsuranceOnFile": "0",
+        "carrierOperation": {
+          "carrierOperationCode": "A",
+          "carrierOperationDesc": "Interstate"
+        },
+        "censusTypeId": {
+          "censusType": "C",
+          "censusTypeDesc": "CARRIER",
+          "censusTypeId": 1
+        },
+        "commonAuthorityStatus": "I",
+        "contractAuthorityStatus": "N",
+        "crashTotal": 1,
+        "dotNumber": 99000005,
+        "driverInsp": 25,
+        "driverOosInsp": 2,
+        "driverOosRate": 8.0,
+        "fatalCrash": 0,
+        "hazmatInsp": 0,
+        "hazmatOosInsp": 0,
+        "hazmatOosRate": 0.0,
+        "injCrash": 0,
+        "isPassengerCarrier": "N",
+        "legalName": "NORTHGATE CARRIERS LLC (DEMO)",
+        "mcs150Outdated": "N",
+        "oosDate": "{{days_ago:40|%Y-%m-%d}}",
+        "phyCity": "MEMPHIS",
+        "phyCountry": "US",
+        "phyState": "TN",
+        "phyStreet": "100 EXAMPLE RD",
+        "phyZip": "00000",
+        "statusCode": "A",
+        "totalDrivers": 8,
+        "totalPowerUnits": 8,
+        "towawayCrash": 1,
+        "vehicleInsp": 22,
+        "vehicleOosInsp": 7,
+        "vehicleOosRate": 31.8,
+        "vehicleOosRateNationalAverage": "23.2",
+        "driverOosRateNationalAverage": "6.4",
+        "hazmatOosRateNationalAverage": "4.4"
+      }
+    },
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "authority": {
+    "content": [
+      {
+        "carrierAuthority": {
+          "applicantID": 9900005,
+          "authority": "Y",
+          "authorizedForBroker": "N",
+          "authorizedForHHG": "N",
+          "authorizedForPassenger": "N",
+          "authorizedForProperty": "Y",
+          "brokerAuthorityStatus": "N",
+          "commonAuthorityStatus": "I",
+          "contractAuthorityStatus": "N",
+          "docketNumber": 9900005,
+          "dotNumber": 99000005,
+          "prefix": "MC"
+        }
+      }
+    ],
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "census": [
+    {
+      "dot_number": "99000005",
+      "legal_name": "NORTHGATE CARRIERS LLC (DEMO)",
+      "add_date": "{{days_ago:1500|%Y%m%d}}",
+      "mcs150_date": "{{days_ago:800|%Y%m%d}}",
+      "status_code": "I",
+      "carrier_operation": "A",
+      "classdef": "AUTHORIZED FOR HIRE",
+      "power_units": "8",
+      "total_drivers": "8",
+      "docket1prefix": "MC",
+      "docket1": "9900005"
+    }
+  ]
+}

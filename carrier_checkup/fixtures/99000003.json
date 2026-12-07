@@ -1,0 +1,95 @@
+{
+  "_scenario": "Brand-new authority, almost no history (red flag despite a good score)",
+  "carrier": {
+    "content": {
+      "_links": {
+        "self": {
+          "href": "https://mobile.fmcsa.dot.gov/qc/services/carriers/99000003"
+        }
+      },
+      "carrier": {
+        "allowedToOperate": "Y",
+        "bipdInsuranceOnFile": "750",
+        "bipdInsuranceRequired": "Y",
+        "bipdRequiredAmount": "750",
+        "bondInsuranceOnFile": "0",
+        "brokerAuthorityStatus": "N",
+        "cargoInsuranceOnFile": "0",
+        "carrierOperation": {
+          "carrierOperationCode": "A",
+          "carrierOperationDesc": "Interstate"
+        },
+        "censusTypeId": {
+          "censusType": "C",
+          "censusTypeDesc": "CARRIER",
+          "censusTypeId": 1
+        },
+        "commonAuthorityStatus": "A",
+        "contractAuthorityStatus": "N",
+        "crashTotal": 0,
+        "dbaName": "SWIFTLANE",
+        "dotNumber": 99000003,
+        "driverInsp": 1,
+        "driverOosInsp": 0,
+        "driverOosRate": 0.0,
+        "fatalCrash": 0,
+        "hazmatInsp": 0,
+        "hazmatOosInsp": 0,
+        "hazmatOosRate": 0.0,
+        "injCrash": 0,
+        "isPassengerCarrier": "N",
+        "legalName": "SWIFTLANE LOGISTICS LLC (DEMO)",
+        "mcs150Outdated": "N",
+        "phyCity": "DENVER",
+        "phyCountry": "US",
+        "phyState": "CO",
+        "phyStreet": "100 EXAMPLE RD",
+        "phyZip": "00000",
+        "statusCode": "A",
+        "totalDrivers": 3,
+        "totalPowerUnits": 3,
+        "towawayCrash": 0,
+        "vehicleInsp": 1,
+        "vehicleOosInsp": 0,
+        "vehicleOosRate": 0.0
+      }
+    },
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "authority": {
+    "content": [
+      {
+        "carrierAuthority": {
+          "applicantID": 9900003,
+          "authority": "Y",
+          "authorizedForBroker": "N",
+          "authorizedForHHG": "N",
+          "authorizedForPassenger": "N",
+          "authorizedForProperty": "Y",
+          "brokerAuthorityStatus": "N",
+          "commonAuthorityStatus": "A",
+          "contractAuthorityStatus": "N",
+          "docketNumber": 9900003,
+          "dotNumber": 99000003,
+          "prefix": "MC"
+        }
+      }
+    ],
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "census": [
+    {
+      "dot_number": "99000003",
+      "legal_name": "SWIFTLANE LOGISTICS LLC (DEMO)",
+      "add_date": "{{days_ago:74|%Y%m%d}}",
+      "mcs150_date": "{{days_ago:74|%Y%m%d}}",
+      "status_code": "A",
+      "carrier_operation": "A",
+      "classdef": "AUTHORIZED FOR HIRE",
+      "power_units": "3",
+      "total_drivers": "3",
+      "docket1prefix": "MC",
+      "docket1": "9900003"
+    }
+  ]
+}

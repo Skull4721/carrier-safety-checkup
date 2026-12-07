@@ -1,0 +1,97 @@
+{
+  "_scenario": "Average carrier with a few cautions (expect a B)",
+  "carrier": {
+    "content": {
+      "_links": {
+        "self": {
+          "href": "https://mobile.fmcsa.dot.gov/qc/services/carriers/99000002"
+        }
+      },
+      "carrier": {
+        "allowedToOperate": "Y",
+        "bipdInsuranceOnFile": "750",
+        "bipdInsuranceRequired": "Y",
+        "bipdRequiredAmount": "750",
+        "bondInsuranceOnFile": "0",
+        "brokerAuthorityStatus": "N",
+        "cargoInsuranceOnFile": "0",
+        "carrierOperation": {
+          "carrierOperationCode": "A",
+          "carrierOperationDesc": "Interstate"
+        },
+        "censusTypeId": {
+          "censusType": "C",
+          "censusTypeDesc": "CARRIER",
+          "censusTypeId": 1
+        },
+        "commonAuthorityStatus": "A",
+        "contractAuthorityStatus": "N",
+        "crashTotal": 3,
+        "dotNumber": 99000002,
+        "driverInsp": 52,
+        "driverOosInsp": 4,
+        "driverOosRate": 7.7,
+        "fatalCrash": 0,
+        "hazmatInsp": 0,
+        "hazmatOosInsp": 0,
+        "hazmatOosRate": 0.0,
+        "injCrash": 0,
+        "isPassengerCarrier": "N",
+        "legalName": "BADLANDS EXPRESS INC (DEMO)",
+        "mcs150Outdated": "Y",
+        "phyCity": "SIOUX FALLS",
+        "phyCountry": "US",
+        "phyState": "SD",
+        "phyStreet": "100 EXAMPLE RD",
+        "phyZip": "00000",
+        "statusCode": "A",
+        "totalDrivers": 20,
+        "totalPowerUnits": 18,
+        "towawayCrash": 3,
+        "vehicleInsp": 40,
+        "vehicleOosInsp": 11,
+        "vehicleOosRate": 27.5,
+        "vehicleOosRateNationalAverage": "23.2",
+        "driverOosRateNationalAverage": "6.4",
+        "hazmatOosRateNationalAverage": "4.4"
+      }
+    },
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "authority": {
+    "content": [
+      {
+        "carrierAuthority": {
+          "applicantID": 9900002,
+          "authority": "Y",
+          "authorizedForBroker": "N",
+          "authorizedForHHG": "N",
+          "authorizedForPassenger": "N",
+          "authorizedForProperty": "Y",
+          "brokerAuthorityStatus": "N",
+          "commonAuthorityStatus": "A",
+          "contractAuthorityStatus": "N",
+          "docketNumber": 9900002,
+          "dotNumber": 99000002,
+          "prefix": "MC"
+        }
+      }
+    ],
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "census": [
+    {
+      "dot_number": "99000002",
+      "legal_name": "BADLANDS EXPRESS INC (DEMO)",
+      "add_date": "{{days_ago:2200|%Y-%m-%dT00:00:00.000}}",
+      "mcs150_date": "{{days_ago:900|%Y-%m-%dT00:00:00.000}}",
+      "status_code": "A",
+      "carrier_operation": "A",
+      "classdef": "AUTHORIZED FOR HIRE",
+      "power_units": "18",
+      "total_drivers": "20",
+      "docket1prefix": "MC",
+      "docket1": "9900002"
+    }
+  ]
+}

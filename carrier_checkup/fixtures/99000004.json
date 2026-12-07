@@ -1,0 +1,99 @@
+{
+  "_scenario": "High out-of-service rates and a fatal crash (expect an F)",
+  "carrier": {
+    "content": {
+      "_links": {
+        "self": {
+          "href": "https://mobile.fmcsa.dot.gov/qc/services/carriers/99000004"
+        }
+      },
+      "carrier": {
+        "allowedToOperate": "Y",
+        "bipdInsuranceOnFile": "1000",
+        "bipdInsuranceRequired": "Y",
+        "bipdRequiredAmount": "750",
+        "bondInsuranceOnFile": "0",
+        "brokerAuthorityStatus": "N",
+        "cargoInsuranceOnFile": "0",
+        "carrierOperation": {
+          "carrierOperationCode": "A",
+          "carrierOperationDesc": "Interstate"
+        },
+        "censusTypeId": {
+          "censusType": "C",
+          "censusTypeDesc": "CARRIER",
+          "censusTypeId": 1
+        },
+        "commonAuthorityStatus": "A",
+        "contractAuthorityStatus": "N",
+        "crashTotal": 6,
+        "dotNumber": 99000004,
+        "driverInsp": 70,
+        "driverOosInsp": 12,
+        "driverOosRate": 17.1,
+        "fatalCrash": 1,
+        "hazmatInsp": 10,
+        "hazmatOosInsp": 2,
+        "hazmatOosRate": 20.0,
+        "injCrash": 2,
+        "isPassengerCarrier": "N",
+        "legalName": "IRONSIDE HAULING CORP (DEMO)",
+        "mcs150Outdated": "N",
+        "phyCity": "GARY",
+        "phyCountry": "US",
+        "phyState": "IN",
+        "phyStreet": "100 EXAMPLE RD",
+        "phyZip": "00000",
+        "safetyRating": "C",
+        "safetyRatingDate": "{{days_ago:500|%Y-%m-%d}}",
+        "statusCode": "A",
+        "totalDrivers": 27,
+        "totalPowerUnits": 25,
+        "towawayCrash": 3,
+        "vehicleInsp": 60,
+        "vehicleOosInsp": 27,
+        "vehicleOosRate": 45.0,
+        "vehicleOosRateNationalAverage": "23.2",
+        "driverOosRateNationalAverage": "6.4",
+        "hazmatOosRateNationalAverage": "4.4"
+      }
+    },
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "authority": {
+    "content": [
+      {
+        "carrierAuthority": {
+          "applicantID": 9900004,
+          "authority": "Y",
+          "authorizedForBroker": "N",
+          "authorizedForHHG": "N",
+          "authorizedForPassenger": "N",
+          "authorizedForProperty": "Y",
+          "brokerAuthorityStatus": "N",
+          "commonAuthorityStatus": "A",
+          "contractAuthorityStatus": "N",
+          "docketNumber": 9900004,
+          "dotNumber": 99000004,
+          "prefix": "MC"
+        }
+      }
+    ],
+    "retrievalDate": "{{days_ago:0|%Y-%m-%dT06:00:00.000+0000}}"
+  },
+  "census": [
+    {
+      "dot_number": "99000004",
+      "legal_name": "IRONSIDE HAULING CORP (DEMO)",
+      "add_date": "{{days_ago:3300|%Y-%m-%dT00:00:00.000}}",
+      "mcs150_date": "{{days_ago:200|%Y-%m-%dT00:00:00.000}}",
+      "status_code": "A",
+      "carrier_operation": "A",
+      "classdef": "AUTHORIZED FOR HIRE",
+      "power_units": "25",
+      "total_drivers": "27",
+      "docket1prefix": "MC",
+      "docket1": "9900004"
+    }
+  ]
+}
