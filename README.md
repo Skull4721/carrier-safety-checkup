@@ -290,6 +290,33 @@ What the tests cover:
 CI runs lint, tests (failing under 85% coverage) and a CLI smoke test on every push and
 pull request with GitHub Actions. No secrets are needed.
 
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Language | Python 3.11+ |
+| HTTP | httpx (retries, timeouts, circuit breaker) |
+| Web UI | Streamlit |
+| Data | Public FMCSA carrier data, SQLite cache with offline fallback |
+| Quality | pytest + coverage, Ruff |
+| CI | GitHub Actions |
+
+## Project layout
+
+```text
+carrier_checkup/           DOT number handling, data providers, caching, grading and CLI
+carrier_checkup/fixtures/  Saved FMCSA responses for demo and offline mode
+streamlit_app.py           Streamlit web app
+docs/                      Screenshots
+tests/                     pytest suite, including network-failure and resilience tests
+```
+
+## What CI checks
+
+Every push and pull request runs [GitHub Actions](.github/workflows/ci.yml):
+
+- **Test**: Lint; Test; CLI smoke test (demo data)
+
 ## Design decisions and trade-offs
 
 - **Rules, not a model.** A points table is less clever than a statistical model but
