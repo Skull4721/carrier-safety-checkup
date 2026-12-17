@@ -23,9 +23,6 @@ regulator codes: `allowedToOperate: N`, `commonAuthorityStatus: I`, `vehicleOosR
 Turning that into a decision takes experience. This tool does that step and shows its
 work: every point taken off the grade has a sentence explaining why.
 
-I have driven trucks for a living, so this is a problem I have seen from the driver's
-seat.
-
 ## Features
 
 - **Report card**: operating status, authority, entity type, power units and drivers,
@@ -64,7 +61,7 @@ seat.
 
 All screenshots use the fictional demo carriers.
 
-## Quick start (demo mode, about 2 minutes)
+## Quick start (demo mode)
 
 You need Python 3.11 or newer.
 
@@ -343,7 +340,7 @@ Every push and pull request runs [GitHub Actions](.github/workflows/ci.yml):
 
 ## Limitations
 
-- **Not verified against the live API from my build environment.** Outbound calls to
+- **Live API integration has not been verified.** Outbound calls to
   FMCSA and data.transportation.gov were blocked where this was built, so the live
   provider is tested only with recorded-format fake responses. Field names come from
   FMCSA's QCMobile documentation and data.transportation.gov's Company Census File
@@ -361,7 +358,7 @@ Every push and pull request runs [GitHub Actions](.github/workflows/ci.yml):
   still counts. The report says so.
 - **Single-process cache.** The breaker and throttle are per process.
 
-## Ideas for later
+## Roadmap
 
 - Add the Licensing & Insurance dataset for authority grant dates, insurance carrier
   names and pending revocations.
